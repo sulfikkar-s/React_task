@@ -1,0 +1,48 @@
+
+
+body {
+  margin: 0;
+}
+
+
+.Bot {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  font-family: Arial, sans-serif;
+}
+
+
+.Bot.🌞light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.Bot.🌚dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.theme-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.Bot.🌞light .theme-btn {
+  background-color: #000;
+  color: #fff;
+}
+
+.Bot.dark .theme-btn {
+  background-color: #fff;
+  color: #000;
+}
+
+
